@@ -1,5 +1,21 @@
-# 💳 Credit Card Default Prediction | Machine Learning Project  
+<!-- readme-refresh 2026-11 -->
+<div align="center">
 
+# 💳 Credit Card Default Prediction
+
+**Predicts whether a credit card client will default next month**
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas" /> <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn" /> <img src="https://img.shields.io/badge/XGBoost-189FDD?style=for-the-badge" alt="XGBoost" /> <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
+
+</div>
+
+## ✨ Highlights
+
+- UCI dataset of 30,000 credit card clients
+- EDA, then Logistic Regression vs Random Forest vs XGBoost
+- Compared on accuracy, ROC-AUC, confusion matrices and feature importance
+
+<!-- body -->
 ## 📘 Overview  
 This project predicts **whether a credit card customer will default** on their next payment, using demographic, financial, and repayment behavior data.  
 It demonstrates a **complete end-to-end ML workflow** — from raw data to business insights and evaluation — built under **1 hour**, simulating a real-world corporate ML pipeline.  
@@ -127,3 +143,7 @@ AI | ML | Data Science | Predictive Analytics | Power BI
 
 ## 🔖 Hashtags  
 #MachineLearning #DataScience #CreditRisk #FinanceAnalytics #Python #AI #XGBoost #MLProject #PredictiveModeling #BankingAI  
+
+---
+
+<div align="center"><sub>Built by <a href="https://github.com/Mokshitsharma">Mokshit Sharma</a> · <a href="https://mokshitsharma27.vercel.app/">Portfolio</a> · <a href="https://www.linkedin.com/in/mokshit-sharma-75b5ab305">LinkedIn</a></sub></div>
