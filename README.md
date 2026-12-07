@@ -9,6 +9,11 @@
 
 </div>
 
+## Problem statement
+
+Banks lose money when credit card customers miss payments, and they need to spot likely defaulters early
+enough to lower limits, offer payment plans or follow up.
+
 ## ✨ Highlights
 
 - UCI dataset of 30,000 credit card clients
@@ -134,6 +139,21 @@ For implementation details or dataset access —
 
 ---
 
+## Setup
+
+```bash
+pip install pandas numpy scikit-learn xgboost matplotlib seaborn jupyter
+jupyter notebook
+```
+
+Download the UCI dataset from Kaggle (link above) into the project folder before running the notebook.
+
+## Limitations and future work
+
+- The data is from Taiwan in 2005, so patterns may differ for Indian card holders today.
+- Defaults are the minority class; tune the decision threshold for recall on defaulters.
+
+
 ## 👨‍💻 Author  
 **Mokshit Sharma**  
 B.Tech + M.Tech (Data Science & Forecasting) | DAVV, Indore  
@@ -147,3 +167,5 @@ AI | ML | Data Science | Predictive Analytics | Power BI
 ---
 
 <div align="center"><sub>Built by <a href="https://github.com/Mokshitsharma">Mokshit Sharma</a> · <a href="https://mokshitsharma27.vercel.app/">Portfolio</a> · <a href="https://www.linkedin.com/in/mokshit-sharma-75b5ab305">LinkedIn</a></sub></div>
+
+<!-- 8-layer -->
